@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h2>{{ title }}</h2>
+  <p class="intro">{{ intro }}</p>
+
+  {% for result in results %}
+    <section>
+      <h3>Q{{ result.number }}. {{ result.question }}</h3>
+      {% if result.note %}
+        <p class="note">{{ result.note }}</p>
+      {% endif %}
+
+      {% if result.chart %}
+        <div class="chart">
+          {% for bar in result.chart %}
+            <div class="barRow">
+              <span class="barLabel">{{ bar.label }}</span>
+              <div class="barArea">
+                <div class="bar" style="width: {{ bar.width }}%"></div>
+              </div>
+              <span class="barValue">{{ bar.value }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <table>
+        <tr>
+          {% for header in result.headers %}
+            <th>{{ header }}</th>
+          {% endfor %}
+        </tr>
+        {% for row in result.rows %}
+          <tr>
+            {% for value in row %}
+              <td>{{ value }}</td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </table>
+    </section>
+  {% endfor %}
+{% endblock %}

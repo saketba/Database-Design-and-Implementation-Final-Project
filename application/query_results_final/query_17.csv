@@ -1,0 +1,12 @@
+service,category,number_of_orders,total_quantity,average_completion_minutes
+Parking,Parking,808,1228.0,60.0
+Laundry,Laundry,788,1190.0,60.0
+Room Service,Room Service,785,1144.0,60.0
+Fitness Class,Fitness,780,1168.0,60.0
+Printing,Business Services,779,1177.0,60.0
+Computer Rental,Equipment Rental,777,1188.0,60.0
+Gift Shop Purchase,Retail,766,1141.0,60.0
+Massage,Spa,762,1140.0,60.0
+Breakfast,Dining,758,1144.0,60.0
+Dinner,Dining,746,1117.0,60.0
+Lunch,Dining,738,1100.0,60.0

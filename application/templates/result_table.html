@@ -1,0 +1,26 @@
+<div class="tableWrap {{ 'tall' if section.table.rows|length > 10 else '' }}">
+  <table class="results">
+    <thead>
+      <tr>
+        {% for header in section.table.headers %}
+          <th class="{{ 'num' if header.numeric else '' }}">{{ header.text }}</th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in section.table.rows %}
+        <tr>
+          {% for cell in row %}
+            <td class="{{ 'num' if cell.numeric else '' }}">
+              {% if cell.bar is not none %}
+                <span class="cellBar"><span style="width: {{ cell.bar }}%"></span></span>
+              {% endif %}
+              {{ cell.text }}
+            </td>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+<p class="rowCount">{{ section.table.rows|length }} row{{ '' if section.table.rows|length == 1 else 's' }}</p>

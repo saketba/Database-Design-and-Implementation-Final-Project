@@ -1,0 +1,65 @@
+facilityId,buildingId,facilityName,facilityType,openingTime,closingTime,maximumCapacity,facilityStatus
+1,1,Restaurant,Restaurant,07:00,22:00,48,Open
+2,1,Fitness Center,Gym,07:00,22:00,63,Open
+3,1,Swimming Pool,Indoor Pool,07:00,22:00,142,Open
+4,1,Outdoor Pool,Outdoor Pool,07:00,22:00,94,Open
+5,1,Wellness Center,Spa,07:00,22:00,94,Open
+6,1,Business Center,Business Center,07:00,22:00,64,Open
+7,1,Parking Garage,Parking,07:00,22:00,70,Open
+8,1,Gift Shop,Retail Shop,07:00,22:00,89,Open
+9,2,Restaurant,Restaurant,07:00,22:00,118,Open
+10,2,Fitness Center,Gym,07:00,22:00,112,Open
+11,2,Swimming Pool,Indoor Pool,07:00,22:00,93,Open
+12,2,Outdoor Pool,Outdoor Pool,07:00,22:00,111,Open
+13,2,Wellness Center,Spa,07:00,22:00,149,Open
+14,2,Business Center,Business Center,07:00,22:00,132,Open
+15,2,Parking Garage,Parking,07:00,22:00,41,Open
+16,2,Gift Shop,Retail Shop,07:00,22:00,141,Open
+17,3,Restaurant,Restaurant,07:00,22:00,41,Open
+18,3,Fitness Center,Gym,07:00,22:00,113,Open
+19,3,Swimming Pool,Indoor Pool,07:00,22:00,70,Open
+20,3,Outdoor Pool,Outdoor Pool,07:00,22:00,140,Open
+21,3,Wellness Center,Spa,07:00,22:00,38,Open
+22,3,Business Center,Business Center,07:00,22:00,126,Open
+23,3,Parking Garage,Parking,07:00,22:00,52,Open
+24,3,Gift Shop,Retail Shop,07:00,22:00,54,Open
+25,4,Restaurant,Restaurant,07:00,22:00,100,Open
+26,4,Fitness Center,Gym,07:00,22:00,148,Open
+27,4,Swimming Pool,Indoor Pool,07:00,22:00,132,Open
+28,4,Outdoor Pool,Outdoor Pool,07:00,22:00,134,Open
+29,4,Wellness Center,Spa,07:00,22:00,107,Open
+30,4,Business Center,Business Center,07:00,22:00,124,Open
+31,4,Parking Garage,Parking,07:00,22:00,87,Open
+32,4,Gift Shop,Retail Shop,07:00,22:00,126,Open
+33,5,Restaurant,Restaurant,07:00,22:00,150,Open
+34,5,Fitness Center,Gym,07:00,22:00,65,Open
+35,5,Swimming Pool,Indoor Pool,07:00,22:00,52,Open
+36,5,Outdoor Pool,Outdoor Pool,07:00,22:00,93,Open
+37,5,Wellness Center,Spa,07:00,22:00,88,Open
+38,5,Business Center,Business Center,07:00,22:00,30,Open
+39,5,Parking Garage,Parking,07:00,22:00,73,Open
+40,5,Gift Shop,Retail Shop,07:00,22:00,127,Open
+41,6,Restaurant,Restaurant,07:00,22:00,51,Open
+42,6,Fitness Center,Gym,07:00,22:00,79,Open
+43,6,Swimming Pool,Indoor Pool,07:00,22:00,54,Open
+44,6,Outdoor Pool,Outdoor Pool,07:00,22:00,122,Open
+45,6,Wellness Center,Spa,07:00,22:00,125,Open
+46,6,Business Center,Business Center,07:00,22:00,112,Open
+47,6,Parking Garage,Parking,07:00,22:00,135,Open
+48,6,Gift Shop,Retail Shop,07:00,22:00,45,Open
+49,7,Restaurant,Restaurant,07:00,22:00,50,Open
+50,7,Fitness Center,Gym,07:00,22:00,84,Open
+51,7,Swimming Pool,Indoor Pool,07:00,22:00,41,Open
+52,7,Outdoor Pool,Outdoor Pool,07:00,22:00,77,Open
+53,7,Wellness Center,Spa,07:00,22:00,106,Open
+54,7,Business Center,Business Center,07:00,22:00,138,Open
+55,7,Parking Garage,Parking,07:00,22:00,110,Open
+56,7,Gift Shop,Retail Shop,07:00,22:00,77,Open
+57,8,Restaurant,Restaurant,07:00,22:00,73,Open
+58,8,Fitness Center,Gym,07:00,22:00,85,Open
+59,8,Swimming Pool,Indoor Pool,07:00,22:00,77,Open
+60,8,Outdoor Pool,Outdoor Pool,07:00,22:00,99,Open
+61,8,Wellness Center,Spa,07:00,22:00,127,Open
+62,8,Business Center,Business Center,07:00,22:00,78,Open
+63,8,Parking Garage,Parking,07:00,22:00,117,Open
+64,8,Gift Shop,Retail Shop,07:00,22:00,49,Open

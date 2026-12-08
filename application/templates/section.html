@@ -1,0 +1,137 @@
+<article class="card {{ 'wide' if section.wide else '' }}" id="q{{ section.number }}">
+  <div class="cardHeading">
+    <span class="queryTag">Q{{ section.number }}</span>
+    <h2>{{ section.question }}</h2>
+  </div>
+
+  {% if section.note %}
+    <p class="note">{{ section.note }}</p>
+  {% endif %}
+
+  {% if section.error %}
+    <p class="error">{{ section.error }}</p>
+
+  {% else %}
+
+    {# ---- Horizontal bar chart ---- #}
+    {% if section.kind == "bars" %}
+      <div class="bars">
+        {% for bar in section.bars %}
+          <div class="barRow">
+            <span class="barLabel">{{ bar.label }}</span>
+            <div class="barTrack">
+              <div class="barFill" style="width: {{ bar.width }}%"></div>
+            </div>
+            <span class="barValue">{{ bar.value }}</span>
+            {% if bar.detail %}
+              <span class="barDetail">{{ bar.detail }}</span>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {# ---- Stacked bars (reservation status) ---- #}
+    {% if section.kind == "stacked" %}
+      <ul class="legend">
+        {% for css, text in section.legend %}
+          <li><span class="swatch {{ css }}"></span>{{ text }}</li>
+        {% endfor %}
+      </ul>
+      <div class="bars">
+        {% for stack in section.stacks %}
+          <div class="barRow">
+            <span class="barLabel">{{ stack.label }}</span>
+            <div class="barTrack stackedTrack">
+              {% for segment in stack.segments %}
+                <div class="segment {{ segment.css }}" style="width: {{ segment.width }}%"
+                     title="{{ segment.title }}"></div>
+              {% endfor %}
+            </div>
+            <span class="barValue">{{ stack.total }}</span>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {# ---- Heat map table (revenue by month and hotel) ---- #}
+    {% if section.kind == "pivot" %}
+      <div class="tableWrap">
+        <table class="pivot">
+          <thead>
+            <tr>
+              <th>Month</th>
+              {% for column in section.pivot.columns %}
+                <th class="num">{{ column }}</th>
+              {% endfor %}
+              <th class="num">All hotels</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in section.pivot.rows %}
+              <tr>
+                <td>{{ row.label }}</td>
+                {% for cell in row.cells %}
+                  <td class="num heat {{ 'dark' if cell.dark else '' }}"
+                      style="background-color: rgba(23, 92, 109, {{ cell.alpha }})">{{ cell.text }}</td>
+                {% endfor %}
+                <td class="num total">{{ row.total }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+
+    {# ---- Side-by-side comparison cards ---- #}
+    {% if section.kind == "compare" %}
+      <div class="compare">
+        {% for card in section.cards %}
+          <div class="compareCard">
+            <h3>{{ card.title }}</h3>
+            <p class="compareBig">{{ card.big }}</p>
+            <p class="compareBigLabel">{{ card.big_label }}</p>
+            <dl>
+              {% for label, value in card.stats %}
+                <div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>
+              {% endfor %}
+            </dl>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {# ---- Single headline number ---- #}
+    {% if section.kind == "stat" %}
+      <div class="stat">
+        <p class="statValue">{{ section.big }}</p>
+        <p class="statLabel">{{ section.big_label }}</p>
+      </div>
+      <div class="bars">
+        {% for bar in section.bars %}
+          <div class="barRow">
+            <span class="barLabel">{{ bar.label }}</span>
+            <div class="barTrack"><div class="barFill" style="width: {{ bar.width }}%"></div></div>
+            <span class="barValue">{{ bar.value }}</span>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {# ---- The result table: shown directly for tables, tucked away for charts ---- #}
+    {% if section.kind == "table" %}
+      {% include "result_table.html" %}
+    {% elif section.table and section.table.rows %}
+      <details>
+        <summary>Show result table</summary>
+        {% include "result_table.html" %}
+      </details>
+    {% endif %}
+
+  {% endif %}
+
+  <details>
+    <summary>Show SQL</summary>
+    <pre><code>{{ section.sql }}</code></pre>
+  </details>
+</article>

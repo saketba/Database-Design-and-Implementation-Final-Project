@@ -1,0 +1,5 @@
+hotelId,hotelName,brandName,address,city,country,phone,email
+1,Last Resort Manhattan,Last Resort Hotels,101 Resort Avenue,New York,USA,555-010-0001,hotel1@example.com
+2,Last Resort Miami,Last Resort Hotels,102 Resort Avenue,Miami,USA,555-010-0002,hotel2@example.com
+3,Last Resort Los Angeles,Last Resort Hotels,103 Resort Avenue,Los Angeles,USA,555-010-0003,hotel3@example.com
+4,Last Resort Chicago,Last Resort Hotels,104 Resort Avenue,Chicago,USA,555-010-0004,hotel4@example.com

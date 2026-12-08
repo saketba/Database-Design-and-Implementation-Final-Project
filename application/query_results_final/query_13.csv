@@ -1,0 +1,4 @@
+payment_method,number_of_payments,net_amount,total_deposits
+Credit Card,4066,1238310.0,284900.0
+Debit Card,908,808838.25,0.0
+Bank Transfer,903,798848.5,0.0

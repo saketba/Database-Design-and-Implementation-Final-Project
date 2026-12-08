@@ -1,0 +1,8 @@
+slotId,slotName,slotSequence,startTime,endTime
+1,Breakfast,1,07:00,09:00
+2,Morning,2,09:00,12:00
+3,Lunch,3,12:00,14:00
+4,Afternoon,4,14:00,17:00
+5,Supper,5,17:00,19:00
+6,Evening,6,19:00,22:00
+7,Night,7,22:00,23:59

@@ -1,0 +1,100 @@
+eventId,hotelId,organizerPartyId,eventName,eventType,startDate,endDate,expectedAttendance,eventStatus
+1,1,1501,Networking Reception 1,Networking Reception,2026-05-15,2026-05-15,57,Completed
+2,2,1526,Business Meeting 2,Business Meeting,2026-09-24,2026-09-24,37,Completed
+3,1,1536,Wedding 3,Wedding,2026-09-30,2026-09-30,19,Completed
+4,2,1522,Business Meeting 4,Business Meeting,2026-08-03,2026-08-03,44,Completed
+5,3,1506,Academic Conference 5,Academic Conference,2026-09-07,2026-09-07,38,Completed
+6,3,1518,Networking Reception 6,Networking Reception,2026-05-20,2026-05-20,51,Completed
+7,1,1504,Training Seminar 7,Training Seminar,2026-05-09,2026-05-09,30,Completed
+8,2,1522,Training Seminar 8,Training Seminar,2026-05-06,2026-05-06,58,Completed
+9,2,1505,Training Seminar 10,Training Seminar,2026-06-20,2026-06-20,39,Completed
+10,3,1518,Business Meeting 11,Business Meeting,2026-04-12,2026-04-12,25,Completed
+11,3,1520,Networking Reception 12,Networking Reception,2026-05-25,2026-05-25,22,Completed
+12,1,1536,Business Meeting 13,Business Meeting,2026-08-19,2026-08-19,29,Completed
+13,2,1506,Business Meeting 14,Business Meeting,2026-05-05,2026-05-05,33,Completed
+14,4,1508,Wedding 15,Wedding,2026-05-04,2026-05-04,40,Completed
+15,3,1503,Training Seminar 16,Training Seminar,2026-04-23,2026-04-23,57,Completed
+16,3,1511,Business Meeting 17,Business Meeting,2026-09-04,2026-09-04,53,Completed
+17,3,1507,Wedding 18,Wedding,2026-05-18,2026-05-18,48,Completed
+18,4,1526,Training Seminar 19,Training Seminar,2026-05-25,2026-05-25,50,Completed
+19,4,1522,Corporate Conference 20,Corporate Conference,2026-06-15,2026-06-15,51,Completed
+20,3,1502,Corporate Conference 21,Corporate Conference,2026-08-16,2026-08-16,20,Completed
+21,2,1510,Corporate Conference 22,Corporate Conference,2026-05-08,2026-05-08,19,Completed
+22,1,1514,Networking Reception 23,Networking Reception,2026-09-23,2026-09-23,19,Completed
+23,1,1527,Training Seminar 24,Training Seminar,2026-06-07,2026-06-07,29,Completed
+24,4,1511,Corporate Conference 25,Corporate Conference,2026-04-25,2026-04-25,60,Completed
+25,4,1507,Business Meeting 26,Business Meeting,2026-08-19,2026-08-19,41,Completed
+26,3,1504,Business Meeting 27,Business Meeting,2026-09-24,2026-09-24,37,Completed
+27,4,1540,Wedding 28,Wedding,2026-05-09,2026-05-09,54,Completed
+28,2,1510,Business Meeting 29,Business Meeting,2026-04-30,2026-04-30,42,Completed
+29,2,1525,Wedding 30,Wedding,2026-09-15,2026-09-15,19,Completed
+30,2,1534,Corporate Conference 31,Corporate Conference,2026-04-05,2026-04-05,24,Completed
+31,3,1528,Business Meeting 32,Business Meeting,2026-08-05,2026-08-05,18,Completed
+32,3,1502,Business Meeting 33,Business Meeting,2026-07-29,2026-07-29,37,Completed
+33,2,1525,Corporate Conference 34,Corporate Conference,2026-07-12,2026-07-12,33,Completed
+34,4,1527,Networking Reception 35,Networking Reception,2026-05-14,2026-05-14,42,Completed
+35,1,1511,Wedding 36,Wedding,2026-05-13,2026-05-13,24,Completed
+36,3,1535,Wedding 37,Wedding,2026-06-08,2026-06-08,57,Completed
+37,4,1531,Networking Reception 38,Networking Reception,2026-07-26,2026-07-26,49,Completed
+38,1,1537,Corporate Conference 39,Corporate Conference,2026-05-04,2026-05-04,39,Completed
+39,3,1531,Networking Reception 40,Networking Reception,2026-04-05,2026-04-05,44,Completed
+40,4,1520,Business Meeting 41,Business Meeting,2026-04-02,2026-04-02,16,Completed
+41,3,1530,Business Meeting 42,Business Meeting,2026-08-09,2026-08-09,15,Completed
+42,1,1528,Networking Reception 43,Networking Reception,2026-09-15,2026-09-15,57,Completed
+43,4,1517,Academic Conference 44,Academic Conference,2026-09-11,2026-09-11,16,Completed
+44,3,1534,Wedding 45,Wedding,2026-05-31,2026-05-31,19,Completed
+45,4,1508,Business Meeting 46,Business Meeting,2026-09-18,2026-09-18,20,Completed
+46,1,1523,Training Seminar 47,Training Seminar,2026-04-28,2026-04-28,16,Completed
+47,3,1523,Wedding 48,Wedding,2026-08-22,2026-08-22,38,Completed
+48,4,1525,Training Seminar 49,Training Seminar,2026-04-23,2026-04-23,40,Completed
+49,4,1531,Corporate Conference 50,Corporate Conference,2026-04-09,2026-04-09,17,Completed
+50,1,1514,Wedding 51,Wedding,2026-09-30,2026-09-30,30,Completed
+51,4,1504,Training Seminar 52,Training Seminar,2026-09-23,2026-09-23,52,Completed
+52,3,1517,Business Meeting 53,Business Meeting,2026-08-18,2026-08-18,28,Completed
+53,3,1536,Corporate Conference 54,Corporate Conference,2026-07-27,2026-07-27,54,Completed
+54,4,1518,Networking Reception 55,Networking Reception,2026-09-11,2026-09-11,34,Completed
+55,1,1513,Training Seminar 56,Training Seminar,2026-06-17,2026-06-17,22,Completed
+56,1,1520,Academic Conference 57,Academic Conference,2026-08-17,2026-08-17,45,Completed
+57,1,1513,Networking Reception 58,Networking Reception,2026-05-23,2026-05-23,25,Completed
+58,3,1502,Academic Conference 59,Academic Conference,2026-09-03,2026-09-03,28,Completed
+59,4,1529,Corporate Conference 60,Corporate Conference,2026-06-18,2026-06-18,40,Completed
+60,1,1538,Academic Conference 61,Academic Conference,2026-08-17,2026-08-17,47,Completed
+61,4,1509,Networking Reception 62,Networking Reception,2026-04-20,2026-04-20,53,Completed
+62,3,1505,Corporate Conference 63,Corporate Conference,2026-07-06,2026-07-06,54,Completed
+63,4,1531,Training Seminar 64,Training Seminar,2026-04-09,2026-04-09,30,Completed
+64,4,1523,Networking Reception 65,Networking Reception,2026-06-11,2026-06-11,39,Completed
+65,2,1501,Networking Reception 66,Networking Reception,2026-08-03,2026-08-03,28,Completed
+66,1,1527,Training Seminar 67,Training Seminar,2026-08-07,2026-08-07,23,Completed
+67,1,1508,Training Seminar 68,Training Seminar,2026-05-04,2026-05-04,16,Completed
+68,1,1519,Wedding 69,Wedding,2026-07-12,2026-07-12,54,Completed
+69,2,1523,Training Seminar 70,Training Seminar,2026-07-04,2026-07-04,38,Completed
+70,4,1526,Networking Reception 71,Networking Reception,2026-09-13,2026-09-13,43,Completed
+71,3,1523,Training Seminar 72,Training Seminar,2026-04-25,2026-04-25,16,Completed
+72,2,1510,Training Seminar 73,Training Seminar,2026-07-24,2026-07-24,15,Completed
+73,3,1540,Academic Conference 74,Academic Conference,2026-09-11,2026-09-11,20,Completed
+74,3,1519,Training Seminar 75,Training Seminar,2026-06-03,2026-06-03,16,Completed
+75,4,1520,Networking Reception 76,Networking Reception,2026-09-17,2026-09-17,41,Completed
+76,1,1530,Networking Reception 77,Networking Reception,2026-06-29,2026-06-29,48,Completed
+77,3,1526,Business Meeting 78,Business Meeting,2026-08-11,2026-08-11,52,Completed
+78,1,1531,Training Seminar 79,Training Seminar,2026-05-14,2026-05-14,25,Completed
+79,1,1502,Training Seminar 80,Training Seminar,2026-09-26,2026-09-26,17,Completed
+80,3,1501,Training Seminar 81,Training Seminar,2026-09-14,2026-09-14,47,Completed
+81,4,1519,Networking Reception 82,Networking Reception,2026-07-24,2026-07-24,39,Completed
+82,1,1534,Business Meeting 83,Business Meeting,2026-04-30,2026-04-30,37,Completed
+83,2,1520,Corporate Conference 84,Corporate Conference,2026-09-15,2026-09-15,18,Completed
+84,3,1525,Wedding 85,Wedding,2026-05-24,2026-05-24,60,Completed
+85,1,1514,Business Meeting 86,Business Meeting,2026-08-27,2026-08-27,53,Completed
+86,3,1536,Corporate Conference 87,Corporate Conference,2026-07-27,2026-07-27,23,Completed
+87,1,1501,Business Meeting 88,Business Meeting,2026-04-03,2026-04-03,24,Completed
+88,2,1517,Academic Conference 89,Academic Conference,2026-04-17,2026-04-17,84,Completed
+89,2,1522,Business Meeting 90,Business Meeting,2026-06-05,2026-06-05,46,Completed
+90,4,1519,Academic Conference 91,Academic Conference,2026-07-31,2026-07-31,60,Completed
+91,4,1532,Academic Conference 92,Academic Conference,2026-08-22,2026-08-22,56,Completed
+92,2,1503,Training Seminar 93,Training Seminar,2026-07-30,2026-07-30,53,Completed
+93,4,1528,Training Seminar 94,Training Seminar,2026-07-09,2026-07-09,38,Completed
+94,3,1527,Wedding 95,Wedding,2026-04-12,2026-04-12,56,Completed
+95,2,1510,Training Seminar 96,Training Seminar,2026-05-05,2026-05-05,37,Completed
+96,3,1525,Academic Conference 97,Academic Conference,2026-04-27,2026-04-27,49,Completed
+97,3,1519,Wedding 98,Wedding,2026-07-09,2026-07-09,28,Completed
+98,4,1518,Corporate Conference 99,Corporate Conference,2026-06-21,2026-06-21,53,Completed
+99,3,1504,Corporate Conference 100,Corporate Conference,2026-04-09,2026-04-09,40,Completed

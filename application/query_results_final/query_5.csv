@@ -1,0 +1,26 @@
+hotel,building,wing,room_number,room_type,times_assigned
+Last Resort Chicago,Building 1,A,101,Standard,78
+Last Resort Manhattan,Building 1,A,101,Standard,74
+Last Resort Los Angeles,Building 1,A,101,Accessible,73
+Last Resort Los Angeles,Building 1,A,103,Deluxe,72
+Last Resort Miami,Building 1,A,101,Standard,69
+Last Resort Los Angeles,Building 1,A,102,Deluxe,63
+Last Resort Chicago,Building 1,A,102,Standard,62
+Last Resort Manhattan,Building 1,A,102,Accessible,61
+Last Resort Miami,Building 1,A,103,Standard,61
+Last Resort Chicago,Building 1,A,103,Standard,59
+Last Resort Manhattan,Building 1,A,103,Standard,57
+Last Resort Miami,Building 1,A,102,Accessible,57
+Last Resort Chicago,Building 1,A,104,Standard,56
+Last Resort Manhattan,Building 1,A,104,Suite,55
+Last Resort Los Angeles,Building 1,A,104,Standard,54
+Last Resort Manhattan,Building 1,A,105,Standard,53
+Last Resort Los Angeles,Building 1,A,201,Deluxe,52
+Last Resort Chicago,Building 1,A,105,Suite,51
+Last Resort Miami,Building 1,A,105,Standard,50
+Last Resort Manhattan,Building 1,A,201,Deluxe,48
+Last Resort Miami,Building 1,A,202,Accessible,47
+Last Resort Chicago,Building 1,A,202,Suite,47
+Last Resort Los Angeles,Building 1,A,105,Suite,46
+Last Resort Chicago,Building 1,A,201,Standard,46
+Last Resort Manhattan,Building 1,A,203,Deluxe,45

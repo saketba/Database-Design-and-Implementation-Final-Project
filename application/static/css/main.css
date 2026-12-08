@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  background: #f4f4f4;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background: #1f3b57;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px 30px 40px;
+}
+
+section {
+  margin-bottom: 25px;
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+h3 {
+  margin: 0 0 5px;
+}
+
+.intro {
+  margin-top: -10px;
+  color: #555;
+}
+
+.note {
+  margin: 0 0 15px;
+  color: #555;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #e9eef3;
+}
+
+/* Bar charts */
+
+.chart {
+  margin-bottom: 15px;
+}
+
+.barRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.barLabel {
+  width: 180px;
+}
+
+.barArea {
+  width: 60%;
+}
+
+.bar {
+  height: 16px;
+  background: #1f3b57;
+}
+
+.barValue {
+  margin-left: 10px;
+}

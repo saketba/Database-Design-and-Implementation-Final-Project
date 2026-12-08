@@ -1,0 +1,53 @@
+serviceId,facilityId,serviceName,serviceCategory,standardPrice,isActive
+1,,Room Accommodation,Accommodation,200.0,1
+2,1,Breakfast,Dining,25.0,1
+3,1,Lunch,Dining,35.0,1
+4,1,Dinner,Dining,55.0,1
+5,,Room Service,Room Service,40.0,1
+6,5,Massage,Spa,100.0,1
+7,2,Fitness Class,Fitness,20.0,1
+8,7,Parking,Parking,35.0,1
+9,,Laundry,Laundry,25.0,1
+10,8,Gift Shop Purchase,Retail,30.0,1
+11,6,Printing,Business Services,10.0,1
+12,6,Computer Rental,Equipment Rental,45.0,1
+13,,Meeting Room Rental,Meeting Room,300.0,1
+14,,Room Accommodation,Accommodation,200.0,1
+15,17,Breakfast,Dining,25.0,1
+16,17,Lunch,Dining,35.0,1
+17,17,Dinner,Dining,55.0,1
+18,,Room Service,Room Service,40.0,1
+19,21,Massage,Spa,100.0,1
+20,18,Fitness Class,Fitness,20.0,1
+21,23,Parking,Parking,35.0,1
+22,,Laundry,Laundry,25.0,1
+23,24,Gift Shop Purchase,Retail,30.0,1
+24,22,Printing,Business Services,10.0,1
+25,22,Computer Rental,Equipment Rental,45.0,1
+26,,Meeting Room Rental,Meeting Room,300.0,1
+27,,Room Accommodation,Accommodation,200.0,1
+28,33,Breakfast,Dining,25.0,1
+29,33,Lunch,Dining,35.0,1
+30,33,Dinner,Dining,55.0,1
+31,,Room Service,Room Service,40.0,1
+32,37,Massage,Spa,100.0,1
+33,34,Fitness Class,Fitness,20.0,1
+34,39,Parking,Parking,35.0,1
+35,,Laundry,Laundry,25.0,1
+36,40,Gift Shop Purchase,Retail,30.0,1
+37,38,Printing,Business Services,10.0,1
+38,38,Computer Rental,Equipment Rental,45.0,1
+39,,Meeting Room Rental,Meeting Room,300.0,1
+40,,Room Accommodation,Accommodation,200.0,1
+41,49,Breakfast,Dining,25.0,1
+42,49,Lunch,Dining,35.0,1
+43,49,Dinner,Dining,55.0,1
+44,,Room Service,Room Service,40.0,1
+45,53,Massage,Spa,100.0,1
+46,50,Fitness Class,Fitness,20.0,1
+47,55,Parking,Parking,35.0,1
+48,,Laundry,Laundry,25.0,1
+49,56,Gift Shop Purchase,Retail,30.0,1
+50,54,Printing,Business Services,10.0,1
+51,54,Computer Rental,Equipment Rental,45.0,1
+52,,Meeting Room Rental,Meeting Room,300.0,1

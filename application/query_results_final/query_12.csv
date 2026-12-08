@@ -1,0 +1,3 @@
+customer_type,total_billing_accounts,total_charges,total_payments,average_bill,outstanding_balance
+Person,2849,2740747.5,2661750.0,962.0,78997.5
+Organization,179,191207.0,184246.75,1068.2,6960.25

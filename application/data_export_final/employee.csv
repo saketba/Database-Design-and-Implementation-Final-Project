@@ -1,0 +1,101 @@
+employeeId,hotelId,firstName,lastName,jobRole,email,hireDate,employmentStatus
+1,1,Lucas,Johnson,Hotel Manager,employee1_0@example.com,2025-01-01,Active
+2,1,Priya,Ahmed,Front Desk Agent,employee1_1@example.com,2025-01-01,Active
+3,1,Adam,Garcia,Housekeeper,employee1_2@example.com,2025-01-01,Active
+4,1,Alex,Kim,Maintenance Technician,employee1_3@example.com,2025-01-01,Active
+5,1,Noah,Brown,Security Officer,employee1_4@example.com,2025-01-01,Active
+6,1,Adam,Johnson,Event Coordinator,employee1_5@example.com,2025-01-01,Active
+7,1,Olivia,Chen,Restaurant Server,employee1_6@example.com,2025-01-01,Active
+8,1,Aisha,Chen,Concierge,employee1_7@example.com,2025-01-01,Active
+9,1,Charlotte,Johnson,Hotel Manager,employee1_8@example.com,2025-01-01,Active
+10,1,Olivia,Ali,Front Desk Agent,employee1_9@example.com,2025-01-01,Active
+11,1,Mia,Martin,Housekeeper,employee1_10@example.com,2025-01-01,Active
+12,1,Adam,Ali,Maintenance Technician,employee1_11@example.com,2025-01-01,Active
+13,1,Emma,Ahmed,Security Officer,employee1_12@example.com,2025-01-01,Active
+14,1,Alex,Khan,Event Coordinator,employee1_13@example.com,2025-01-01,Active
+15,1,Daniel,Smith,Restaurant Server,employee1_14@example.com,2025-01-01,Active
+16,1,Arjun,Lee,Concierge,employee1_15@example.com,2025-01-01,Active
+17,1,James,Chen,Hotel Manager,employee1_16@example.com,2025-01-01,Active
+18,1,Charlotte,Patel,Front Desk Agent,employee1_17@example.com,2025-01-01,Active
+19,1,Jordan,Khan,Housekeeper,employee1_18@example.com,2025-01-01,Active
+20,1,Liam,Kim,Maintenance Technician,employee1_19@example.com,2025-01-01,Active
+21,1,Charlotte,Davis,Security Officer,employee1_20@example.com,2025-01-01,Active
+22,1,Priya,Kim,Event Coordinator,employee1_21@example.com,2025-01-01,Active
+23,1,Charlotte,Patel,Restaurant Server,employee1_22@example.com,2025-01-01,Active
+24,1,Priya,Johnson,Concierge,employee1_23@example.com,2025-01-01,Active
+25,1,Sophia,Thomas,Hotel Manager,employee1_24@example.com,2025-01-01,Active
+26,2,Emma,Rahman,Hotel Manager,employee2_0@example.com,2025-01-01,Active
+27,2,Mia,Davis,Front Desk Agent,employee2_1@example.com,2025-01-01,Active
+28,2,James,Wilson,Housekeeper,employee2_2@example.com,2025-01-01,Active
+29,2,Liam,Wilson,Maintenance Technician,employee2_3@example.com,2025-01-01,Active
+30,2,Maya,Rahman,Security Officer,employee2_4@example.com,2025-01-01,Active
+31,2,Minji,Patel,Event Coordinator,employee2_5@example.com,2025-01-01,Active
+32,2,Jordan,Martin,Restaurant Server,employee2_6@example.com,2025-01-01,Active
+33,2,Omar,Chen,Concierge,employee2_7@example.com,2025-01-01,Active
+34,2,Aisha,Singh,Hotel Manager,employee2_8@example.com,2025-01-01,Active
+35,2,Liam,Wilson,Front Desk Agent,employee2_9@example.com,2025-01-01,Active
+36,2,Arjun,Chen,Housekeeper,employee2_10@example.com,2025-01-01,Active
+37,2,James,Park,Maintenance Technician,employee2_11@example.com,2025-01-01,Active
+38,2,Emma,Jones,Security Officer,employee2_12@example.com,2025-01-01,Active
+39,2,Jordan,Rahman,Event Coordinator,employee2_13@example.com,2025-01-01,Active
+40,2,Alex,Khan,Restaurant Server,employee2_14@example.com,2025-01-01,Active
+41,2,James,Thomas,Concierge,employee2_15@example.com,2025-01-01,Active
+42,2,Maya,Lee,Hotel Manager,employee2_16@example.com,2025-01-01,Active
+43,2,Jordan,Johnson,Front Desk Agent,employee2_17@example.com,2025-01-01,Active
+44,2,Emma,Ali,Housekeeper,employee2_18@example.com,2025-01-01,Active
+45,2,Aisha,Wilson,Maintenance Technician,employee2_19@example.com,2025-01-01,Active
+46,2,Liam,Davis,Security Officer,employee2_20@example.com,2025-01-01,Active
+47,2,Noah,Lee,Event Coordinator,employee2_21@example.com,2025-01-01,Active
+48,2,Priya,Johnson,Restaurant Server,employee2_22@example.com,2025-01-01,Active
+49,2,Maya,Garcia,Concierge,employee2_23@example.com,2025-01-01,Active
+50,2,Minji,Johnson,Hotel Manager,employee2_24@example.com,2025-01-01,Active
+51,3,Adam,Singh,Hotel Manager,employee3_0@example.com,2025-01-01,Active
+52,3,Jordan,Khan,Front Desk Agent,employee3_1@example.com,2025-01-01,Active
+53,3,Aisha,Kim,Housekeeper,employee3_2@example.com,2025-01-01,Active
+54,3,Lucas,Kim,Maintenance Technician,employee3_3@example.com,2025-01-01,Active
+55,3,Sara,Thomas,Security Officer,employee3_4@example.com,2025-01-01,Active
+56,3,Omar,Ahmed,Event Coordinator,employee3_5@example.com,2025-01-01,Active
+57,3,Omar,Martin,Restaurant Server,employee3_6@example.com,2025-01-01,Active
+58,3,Sara,Nguyen,Concierge,employee3_7@example.com,2025-01-01,Active
+59,3,Daniel,Wilson,Hotel Manager,employee3_8@example.com,2025-01-01,Active
+60,3,Aisha,Khan,Front Desk Agent,employee3_9@example.com,2025-01-01,Active
+61,3,Omar,Jones,Housekeeper,employee3_10@example.com,2025-01-01,Active
+62,3,Lucas,Park,Maintenance Technician,employee3_11@example.com,2025-01-01,Active
+63,3,Mia,Ali,Security Officer,employee3_12@example.com,2025-01-01,Active
+64,3,Aisha,Ahmed,Event Coordinator,employee3_13@example.com,2025-01-01,Active
+65,3,Jordan,Smith,Restaurant Server,employee3_14@example.com,2025-01-01,Active
+66,3,Adam,Thomas,Concierge,employee3_15@example.com,2025-01-01,Active
+67,3,Alex,Brown,Hotel Manager,employee3_16@example.com,2025-01-01,Active
+68,3,Sophia,Garcia,Front Desk Agent,employee3_17@example.com,2025-01-01,Active
+69,3,Lucas,Ahmed,Housekeeper,employee3_18@example.com,2025-01-01,Active
+70,3,Noah,Thomas,Maintenance Technician,employee3_19@example.com,2025-01-01,Active
+71,3,Lucas,Patel,Security Officer,employee3_20@example.com,2025-01-01,Active
+72,3,Arjun,Garcia,Event Coordinator,employee3_21@example.com,2025-01-01,Active
+73,3,Arjun,Rahman,Restaurant Server,employee3_22@example.com,2025-01-01,Active
+74,3,Liam,Wilson,Concierge,employee3_23@example.com,2025-01-01,Active
+75,3,Sophia,Martin,Hotel Manager,employee3_24@example.com,2025-01-01,Active
+76,4,Charlotte,Ahmed,Hotel Manager,employee4_0@example.com,2025-01-01,Active
+77,4,Lucas,Wilson,Front Desk Agent,employee4_1@example.com,2025-01-01,Active
+78,4,Daniel,Lee,Housekeeper,employee4_2@example.com,2025-01-01,Active
+79,4,Liam,Jones,Maintenance Technician,employee4_3@example.com,2025-01-01,Active
+80,4,James,Singh,Security Officer,employee4_4@example.com,2025-01-01,Active
+81,4,Alex,Martin,Event Coordinator,employee4_5@example.com,2025-01-01,Active
+82,4,Olivia,Chen,Restaurant Server,employee4_6@example.com,2025-01-01,Active
+83,4,Jordan,Rahman,Concierge,employee4_7@example.com,2025-01-01,Active
+84,4,Alex,Rahman,Hotel Manager,employee4_8@example.com,2025-01-01,Active
+85,4,Emma,Smith,Front Desk Agent,employee4_9@example.com,2025-01-01,Active
+86,4,Lucas,Ali,Housekeeper,employee4_10@example.com,2025-01-01,Active
+87,4,Alex,Kim,Maintenance Technician,employee4_11@example.com,2025-01-01,Active
+88,4,Adam,Wilson,Security Officer,employee4_12@example.com,2025-01-01,Active
+89,4,Olivia,Thomas,Event Coordinator,employee4_13@example.com,2025-01-01,Active
+90,4,Adam,Park,Restaurant Server,employee4_14@example.com,2025-01-01,Active
+91,4,Olivia,Brown,Concierge,employee4_15@example.com,2025-01-01,Active
+92,4,Jordan,Thomas,Hotel Manager,employee4_16@example.com,2025-01-01,Active
+93,4,Minji,Khan,Front Desk Agent,employee4_17@example.com,2025-01-01,Active
+94,4,Maya,Chen,Housekeeper,employee4_18@example.com,2025-01-01,Active
+95,4,Liam,Ali,Maintenance Technician,employee4_19@example.com,2025-01-01,Active
+96,4,Priya,Wilson,Security Officer,employee4_20@example.com,2025-01-01,Active
+97,4,Daniel,Jones,Event Coordinator,employee4_21@example.com,2025-01-01,Active
+98,4,Omar,Nguyen,Restaurant Server,employee4_22@example.com,2025-01-01,Active
+99,4,Liam,Brown,Concierge,employee4_23@example.com,2025-01-01,Active
+100,4,Maya,Wilson,Hotel Manager,employee4_24@example.com,2025-01-01,Active
